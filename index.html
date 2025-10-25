@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lost & Found Matching</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+  <header>
+    <h1>Lost & Found Matching System</h1>
+  </header>
+
+  <!-- Lost Items -->
+  <section class="items-section">
+    <h2>Lost Items</h2>
+    <div id="lost-items"></div>
+    <button onclick="addItem('lost')">+ Add Lost Item</button>
+  </section>
+
+  <!-- Found Items -->
+  <section class="items-section">
+    <h2>Found Items</h2>
+    <div id="found-items"></div>
+    <button onclick="addItem('found')">+ Add Found Item</button>
+  </section>
+
+  <!-- Algorithm Selection -->
+  <section class="algorithm-section">
+    <h2>Select Matching Algorithm</h2>
+    <select id="algorithm">
+      <option value="greedy">Greedy Matching</option>
+      <option value="hungarian">Hungarian Algorithm</option>
+      <option value="cluster">Similarity Clustering</option>
+    </select>
+    <button onclick="runAlgorithm()">Run Matching</button>
+  </section>
+
+  <!-- Results -->
+  <section class="results-section">
+    <h2>Results</h2>
+    <div id="results">Results will appear here</div>
+  </section>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

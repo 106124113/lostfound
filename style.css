@@ -1,0 +1,59 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #eef2f5;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  text-align: center;
+  color: #2b2d42;
+}
+
+.items-section, .algorithm-section, .results-section {
+  margin-top: 25px;
+}
+
+button {
+  background-color: #2b2d42;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #3a3c5c;
+}
+
+input {
+  padding: 6px;
+  margin: 4px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.item-container {
+  margin-bottom: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.results-section {
+  background-color: #f1f5f9;
+  padding: 12px;
+  border-radius: 8px;
+  min-height: 80px;
+}
